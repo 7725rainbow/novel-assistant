@@ -1,0 +1,5 @@
+{
+  "name": "Novel Assistant",
+  "description": "A distraction-free novel writing environment powered by Gemini AI for plot generation, character development, and writing assistance.",
+  "requestFramePermissions": []
+}
